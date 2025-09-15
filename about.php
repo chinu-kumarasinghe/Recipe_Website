@@ -16,7 +16,7 @@
         </nav>
     </header>
     <main>
-        <h2>What We Do</h2>
+        <h2>What We Do </h2>
         <p>Our website provides a collection of recipes from all around the world. Our goal is to make cooking easy and fun for everyone. Each recipe includes ingredients, steps, and images to guide you through the process.</p>
     </main>
     <footer>
